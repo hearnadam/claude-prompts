@@ -7,7 +7,7 @@ Claude Code currently ships as a native executable with bundled JavaScript chunk
 1. Pins `@anthropic-ai/claude-code` as a dependency.
 2. Resolves the local native `claude` binary, falling back to `CLAUDE_BIN` or `claude` on `PATH`.
 3. Captures stable CLI surfaces such as `claude --help` and `claude auto-mode defaults`.
-4. Finds large embedded JavaScript chunks in the native binary, parses them with Babel, and emits substantial prompt-shaped AST candidates.
+4. Finds large embedded JavaScript chunks in the native binary (or parses the Bun AOT `BUNAOT01` string table on newer builds), parses them, and emits substantial prompt-shaped candidates.
 
 ## Quick Start
 
