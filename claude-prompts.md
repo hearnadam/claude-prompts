@@ -1,7 +1,7 @@
 # Claude Code Extracted Prompts
 
 Source binary: node_modules/@anthropic-ai/claude-code-linux-x64/claude
-Claude Code: 2.1.348 (Claude Code)
+Claude Code: 2.1.351 (Claude Code)
 
 Notes:
 - Claude Code does not currently expose a structured prompt-debug command like `codex debug prompt-input`.
@@ -13,7 +13,6 @@ Notes:
 - [claude-agent-sdk](prompts/claude-agent-sdk.md)
 - [claude-code](prompts/claude-code.md)
 - [claude-code-an-ai-assistant-that-orchestrates-software-engineering-tasks](prompts/claude-code-an-ai-assistant-that-orchestrates-software-engineering-tasks.md)
-- [codebase-search-specialist](prompts/codebase-search-specialist.md)
 - [commit-message-helper](prompts/commit-message-helper.md)
 - [comparing-the-findings-of-an-automated-code-review-with-comments-from-ea](prompts/comparing-the-findings-of-an-automated-code-review-with-comments-from-ea.md)
 - [conversation-summary-continuation](prompts/conversation-summary-continuation.md)
