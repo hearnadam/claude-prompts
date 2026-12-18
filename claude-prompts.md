@@ -1,7 +1,7 @@
 # Claude Code Extracted Prompts
 
 Source binary: node_modules/@anthropic-ai/claude-code-linux-x64/claude
-Claude Code: 2.1.351 (Claude Code)
+Claude Code: 2.1.352 (Claude Code)
 
 Notes:
 - Claude Code does not currently expose a structured prompt-debug command like `codex debug prompt-input`.
@@ -40,7 +40,6 @@ Notes:
 - [pull-request-helper](prompts/pull-request-helper.md)
 - [pull-request-helper-2](prompts/pull-request-helper-2.md)
 - [security-monitor-agent](prompts/security-monitor-agent.md)
-- [selecting-memories-that-will-be-useful-to-claude-code-as-it-processes-a](prompts/selecting-memories-that-will-be-useful-to-claude-code-as-it-processes-a.md)
 - [status-line-setup-agent](prompts/status-line-setup-agent.md)
 - [team-shutdown-reminder](prompts/team-shutdown-reminder.md)
 - [usage-friction-points](prompts/usage-friction-points.md)
