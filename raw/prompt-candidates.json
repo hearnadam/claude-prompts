@@ -4,15 +4,15 @@
     "length": 1260,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113580387
+      "offset": 113992297
     }
   },
   {
     "name": "claude-agent-sdk",
-    "length": 3563,
+    "length": 4076,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113036996
+      "offset": 113436436
     }
   },
   {
@@ -20,7 +20,7 @@
     "length": 402,
     "source": {
       "kind": "aot-longstring",
-      "offset": 102058186
+      "offset": 102322984
     }
   },
   {
@@ -28,7 +28,7 @@
     "length": 415,
     "source": {
       "kind": "aot-longstring",
-      "offset": 112789248
+      "offset": 113198700
     }
   },
   {
@@ -36,7 +36,7 @@
     "length": 746,
     "source": {
       "kind": "aot-longstring",
-      "offset": 112981226
+      "offset": 113382410
     }
   },
   {
@@ -44,7 +44,7 @@
     "length": 673,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113584502
+      "offset": 113996412
     }
   },
   {
@@ -52,7 +52,7 @@
     "length": 1699,
     "source": {
       "kind": "aot-longstring",
-      "offset": 102739450
+      "offset": 103020304
     }
   },
   {
@@ -60,7 +60,7 @@
     "length": 1587,
     "source": {
       "kind": "aot-longstring",
-      "offset": 108127239
+      "offset": 108475947
     }
   },
   {
@@ -68,7 +68,7 @@
     "length": 2879,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113616072
+      "offset": 114027982
     }
   },
   {
@@ -76,7 +76,7 @@
     "length": 1499,
     "source": {
       "kind": "aot-longstring",
-      "offset": 112929990
+      "offset": 113333132
     }
   },
   {
@@ -84,7 +84,7 @@
     "length": 951,
     "source": {
       "kind": "aot-longstring",
-      "offset": 112056226
+      "offset": 112461537
     }
   },
   {
@@ -92,7 +92,7 @@
     "length": 1046,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113583455
+      "offset": 113995365
     }
   },
   {
@@ -100,7 +100,7 @@
     "length": 876,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113612688
+      "offset": 114024598
     }
   },
   {
@@ -108,7 +108,7 @@
     "length": 396,
     "source": {
       "kind": "aot-longstring",
-      "offset": 107224251
+      "offset": 107555769
     }
   },
   {
@@ -116,7 +116,7 @@
     "length": 483,
     "source": {
       "kind": "aot-longstring",
-      "offset": 111251282
+      "offset": 111661420
     }
   },
   {
@@ -124,7 +124,7 @@
     "length": 4837,
     "source": {
       "kind": "aot-longstring",
-      "offset": 112968630
+      "offset": 113369814
     }
   },
   {
@@ -132,7 +132,7 @@
     "length": 1364,
     "source": {
       "kind": "aot-longstring",
-      "offset": 111207798
+      "offset": 111598512
     }
   },
   {
@@ -140,7 +140,7 @@
     "length": 482,
     "source": {
       "kind": "aot-longstring",
-      "offset": 111436800
+      "offset": 111849948
     }
   },
   {
@@ -148,7 +148,7 @@
     "length": 939,
     "source": {
       "kind": "aot-longstring",
-      "offset": 111437766
+      "offset": 111850914
     }
   },
   {
@@ -156,7 +156,7 @@
     "length": 317,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113128742
+      "offset": 113506916
     }
   },
   {
@@ -164,7 +164,7 @@
     "length": 368,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113129382
+      "offset": 113507556
     }
   },
   {
@@ -172,7 +172,7 @@
     "length": 257,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113131150
+      "offset": 113509324
     }
   },
   {
@@ -180,7 +180,7 @@
     "length": 244,
     "source": {
       "kind": "aot-longstring",
-      "offset": 102894370
+      "offset": 103168880
     }
   },
   {
@@ -188,7 +188,7 @@
     "length": 462,
     "source": {
       "kind": "aot-longstring",
-      "offset": 111466190
+      "offset": 111870720
     }
   },
   {
@@ -196,7 +196,7 @@
     "length": 506,
     "source": {
       "kind": "aot-longstring",
-      "offset": 111468158
+      "offset": 111881500
     }
   },
   {
@@ -204,7 +204,7 @@
     "length": 433,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113131668
+      "offset": 113509842
     }
   },
   {
@@ -212,7 +212,7 @@
     "length": 569,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113254340
+      "offset": 113659558
     }
   },
   {
@@ -220,23 +220,31 @@
     "length": 1199,
     "source": {
       "kind": "aot-longstring",
-      "offset": 101664308
+      "offset": 101886452
     }
   },
   {
     "name": "pull-request-helper",
-    "length": 3159,
+    "length": 2734,
     "source": {
       "kind": "aot-longstring",
-      "offset": 111473086
+      "offset": 102424923
     }
   },
   {
     "name": "pull-request-helper-2",
+    "length": 3159,
+    "source": {
+      "kind": "aot-longstring",
+      "offset": 111899052
+    }
+  },
+  {
+    "name": "pull-request-helper-3",
     "length": 383,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113582281
+      "offset": 113994191
     }
   },
   {
@@ -244,7 +252,7 @@
     "length": 8214,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113000640
+      "offset": 113401874
     }
   },
   {
@@ -252,7 +260,7 @@
     "length": 12310,
     "source": {
       "kind": "aot-longstring",
-      "offset": 113046856
+      "offset": 113449654
     }
   },
   {
@@ -260,7 +268,7 @@
     "length": 566,
     "source": {
       "kind": "aot-longstring",
-      "offset": 103210538
+      "offset": 103495151
     }
   },
   {
@@ -268,7 +276,7 @@
     "length": 512,
     "source": {
       "kind": "aot-longstring",
-      "offset": 112942691
+      "offset": 113344481
     }
   },
   {
@@ -276,7 +284,7 @@
     "length": 522,
     "source": {
       "kind": "aot-longstring",
-      "offset": 112945894
+      "offset": 113347684
     }
   },
   {
@@ -284,7 +292,7 @@
     "length": 2662,
     "source": {
       "kind": "aot-longstring",
-      "offset": 100775346
+      "offset": 101037652
     }
   },
   {
@@ -292,7 +300,7 @@
     "length": 464,
     "source": {
       "kind": "aot-longstring",
-      "offset": 112945430
+      "offset": 113347220
     }
   },
   {
@@ -300,7 +308,7 @@
     "length": 371,
     "source": {
       "kind": "aot-longstring",
-      "offset": 112942320
+      "offset": 113344110
     }
   },
   {
@@ -308,7 +316,7 @@
     "length": 306,
     "source": {
       "kind": "aot-longstring",
-      "offset": 112946416
+      "offset": 113348206
     }
   },
   {
@@ -316,7 +324,7 @@
     "length": 1112,
     "source": {
       "kind": "aot-longstring",
-      "offset": 112943204
+      "offset": 113344994
     }
   },
   {
@@ -324,7 +332,7 @@
     "length": 402,
     "source": {
       "kind": "aot-longstring",
-      "offset": 112941918
+      "offset": 113343708
     }
   },
   {
@@ -332,7 +340,7 @@
     "length": 590,
     "source": {
       "kind": "aot-longstring",
-      "offset": 111385766
+      "offset": 111798914
     }
   }
 ]
