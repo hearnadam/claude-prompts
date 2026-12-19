@@ -1,7 +1,7 @@
 # Claude Code Extracted Prompts
 
 Source binary: node_modules/@anthropic-ai/claude-code-linux-x64/claude
-Claude Code: 2.1.352 (Claude Code)
+Claude Code: 2.1.353 (Claude Code)
 
 Notes:
 - Claude Code does not currently expose a structured prompt-debug command like `codex debug prompt-input`.
@@ -39,6 +39,7 @@ Notes:
 - [planning-specialist](prompts/planning-specialist.md)
 - [pull-request-helper](prompts/pull-request-helper.md)
 - [pull-request-helper-2](prompts/pull-request-helper-2.md)
+- [pull-request-helper-3](prompts/pull-request-helper-3.md)
 - [security-monitor-agent](prompts/security-monitor-agent.md)
 - [status-line-setup-agent](prompts/status-line-setup-agent.md)
 - [team-shutdown-reminder](prompts/team-shutdown-reminder.md)
